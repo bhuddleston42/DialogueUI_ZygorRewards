@@ -1,6 +1,6 @@
 # Dialogue UI - Zygor Rewards
 
-Version: **0.1.0** | World of Warcraft Retail
+Version: **0.1.1** | World of Warcraft Retail
 
 See Zygor's recommended quest reward without leaving Dialogue UI.
 
@@ -48,7 +48,7 @@ UI size, and whether you use a controller. Do not upload your WTF folder.
 ## Compatibility
 
 Built against the installed Dialogue UI 1.0.5 and Zygor 9.6 metadata, for Retail
-interface versions 120105. Classic is not supported by this package.
+interface versions 120107. Classic is not supported by this package.
 The recommendation and silver emblem have been confirmed working in-game by
 the author. Broader theme/size and controller coverage has not been verified.
 The added diagnostics and error handling have automated coverage.

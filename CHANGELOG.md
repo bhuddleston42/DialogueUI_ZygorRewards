@@ -1,3 +1,7 @@
+# 0.1.1
+
+Update Retail compatibility metadata for Midnight 12.1.7 (interface 120107). No gameplay behavior changes. Automated checks supplement, but do not replace, in-game validation.
+
 # 0.1.0
 
 Update Retail compatibility metadata for Midnight 12.1.5 (interface 120105).
